@@ -1,0 +1,13 @@
+
+==========================================
+AI CAREER RECOMMENDATION REPORT
+==========================================
+
+Name: priya
+Age: 22
+
+Best Career Match:
+Machine Learning Engineer
+
+Top Recommendations:
+[('Machine Learning Engineer', 40), ('UI/UX Designer', 35), ('Data Scientist', 20)]
